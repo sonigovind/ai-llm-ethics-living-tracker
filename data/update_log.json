@@ -207,5 +207,16 @@
     "review_queue": 630,
     "auto_promoted": 0,
     "notes": "Completed without recorded source errors"
+  },
+  {
+    "run_time": "2026-11-30T11:59:15+00:00",
+    "mode": "scheduled/manual",
+    "sources_checked": 28,
+    "candidates_fetched": 599,
+    "new_after_dedupe": 42,
+    "new_this_week": 91,
+    "review_queue": 672,
+    "auto_promoted": 0,
+    "notes": "OpenAlex/Agentic AI governance and safety: HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=agentic+AI+autonomous+agents+governance+safety+accountability+privacy&filter=from_publication_date%3A2026-11-20%2Cto_publication_date%3A2026-11-30&sort=publication_date%3Adesc&per_page=30"
   }
 ]
