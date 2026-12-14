@@ -229,5 +229,16 @@
     "review_queue": 709,
     "auto_promoted": 0,
     "notes": "Completed without recorded source errors"
+  },
+  {
+    "run_time": "2026-12-14T17:46:49+00:00",
+    "mode": "scheduled/manual",
+    "sources_checked": 29,
+    "candidates_fetched": 681,
+    "new_after_dedupe": 39,
+    "new_this_week": 76,
+    "review_queue": 748,
+    "auto_promoted": 0,
+    "notes": "Completed without recorded source errors"
   }
 ]
